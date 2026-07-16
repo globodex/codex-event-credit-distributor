@@ -1,0 +1,6 @@
+requester,event,credit_type,assigned_code_or_url,newly_allocated
+Example Organiser,https://example.com/test-event,CODEX CREDITS,chatgpt.com/codex/p/THISISNOTAREALCREDIT001,true
+Example Organiser,https://example.com/test-event,CODEX CREDITS,chatgpt.com/codex/p/THISISNOTAREALCREDIT002,true
+Example Organiser,https://example.com/test-event,CODEX CREDITS,chatgpt.com/codex/p/THISISNOTAREALCREDIT003,true
+Example Organiser,https://example.com/test-event,CODEX CREDITS,chatgpt.com/codex/p/THISISNOTAREALCREDIT004,true
+Example Organiser,https://example.com/test-event,CODEX CREDITS,chatgpt.com/codex/p/INACTIVETESTCREDIT0001,false
