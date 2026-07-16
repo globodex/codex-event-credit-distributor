@@ -1,0 +1,11 @@
+output/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.private.csv
+/attendees.csv
+/credits.csv
+/allocation.csv
+/draft-previews.json
+/summary.json

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Event Credit Distributor"
+  short_description: "Safely distribute unique Codex event credits"
+  default_prompt: "Use $codex-event-credit-distributor to validate attendees and credit links, prepare individual email drafts, and require confirmation before sending."
